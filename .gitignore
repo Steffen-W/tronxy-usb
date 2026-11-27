@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Personal files (models, G-code, logs) - local only, never in the repo
+private/
+*.gcode
+*.gco
+*.log
+*.AppImage
+
+# Settings from before the package existed (imported once on first start)
+tronxy_gui.json
+.tronxy_gui_state.json
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
